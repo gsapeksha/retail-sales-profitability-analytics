@@ -1,0 +1,23 @@
+# IDE & Editor Settings
+.vscode/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & Secrets
+.env
+.env.*
+
+# Microsoft Office / Excel Temporary Lock Files
+~$*
+
+# OS Metadata Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Temporary Files
+*.log
+*.tmp
